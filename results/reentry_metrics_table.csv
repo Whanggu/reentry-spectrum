@@ -1,0 +1,14 @@
+system,clade,resolution,n,m,reciprocity,reciprocity_null,reciprocity_z,scc_frac,rho_norm,rho_norm_z,F0,F0_null,F0_z,back_frac,back_frac_null,back_frac_z,n_null
+C. elegans hermaphrodite,Nematoda,cellular,335,3793,0.3528,0.0631,61.1585,0.8209,1.3511,-1.1115,0.4737,0.5579,-8.6785,0.148,0.1889,-6.4303,100.0
+C. elegans male,Nematoda,cellular,559,5246,0.2844,0.036,71.0517,0.6064,1.8618,33.2523,0.4134,0.5082,-12.0185,0.1326,0.1718,-7.31,100.0
+Platynereis larva (whole body),Annelida,cellular,2675,14066,0.1342,0.0084,121.7979,0.6336,2.2732,10.9799,0.41,0.5142,-24.5225,0.1324,0.1767,-15.4754,100.0
+Ciona tadpole larva,Chordata (Tunicata),cellular,205,2854,0.1955,0.1099,13.5166,0.9805,1.3734,12.7379,0.5129,0.5792,-6.3548,0.1775,0.2093,-3.9115,100.0
+Drosophila larva brain,Arthropoda (Insecta),cellular,2952,110140,0.2569,0.0249,346.6743,0.9519,1.8719,294.0188,0.6342,0.7577,-76.6464,0.2239,0.2922,-41.0943,50.0
+Drosophila adult brain (FlyWire),Arthropoda (Insecta),cellular,134181,2700513,0.1398,0.0031,2640.3038,0.8925,4.7178,18.4083,0.596,0.6827,-202.4857,0.2022,0.2495,-166.5362,20.0
+"Mouse V1 mm3 (MICrONS, proofread)",Chordata (Mammalia),cellular,50943,7463640,0.0766,0.0114,1126.15,0.9962,2.1347,159.7782,0.4664,0.4603,61.2067,0.1548,0.1519,30.4715,20.0
+"Rat whole brain (BAMS, areal)",Chordata (Mammalia),areal,493,33011,0.426,0.3924,41.5168,1.0,1.5724,3.9946,0.6402,0.6358,2.5327,0.2554,0.2461,5.6261,100.0
+Macaque cortex 29 areas (Markov FLNe),Chordata (Mammalia),areal,29,536,0.7985,0.7052,8.0107,1.0,1.034,2.8019,0.8253,0.5067,6.9239,0.331,0.1753,5.7796,100.0
+GPT-2 small (single pass),Transformer LLM,component,158,11611,0.0,,,0.0063,0.0,,0.2871,,,0.0,,,
+GPT-2 small (with autoregressive loop),Transformer LLM,component,158,11612,0.0002,,,1.0,0.2814,,0.2878,,,0.0002,,,
+Llama-2-70B-like (single pass),Transformer LLM,component,5202,13366521,0.0,,,0.0002,0.0,,0.3253,,,0.0,,,
+Llama-2-70B-like (with autoregressive loop),Transformer LLM,component,5202,13366522,0.0,,,1.0,0.1567,,0.3253,,,0.0,,,
