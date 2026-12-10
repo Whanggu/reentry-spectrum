@@ -1,6 +1,6 @@
 # A reentry spectrum across nervous systems and language models
 
-Code and results for the manuscript *A reentry spectrum across nervous systems and language models: calibrating theory-derived indicators of consciousness* (in preparation for *Neuroscience of Consciousness*) by Jong Seok Bae, Department of Neurology, Kangdong Sacred Heart Hospital, Hallym University College of Medicine, Seoul, Republic of Korea.
+Code and results for the manuscript *A reentry spectrum across nervous systems and language models: benchmarking theory-derived indicators of consciousness* (in preparation for *Neuroscience of Consciousness*) by Jong Seok Bae, Department of Neurology, Kangdong Sacred Heart Hospital, Hallym University College of Medicine, Seoul, Republic of Korea.
 
 The analysis applies the same reentry measures (reciprocity, trophic incoherence, backward share of weight, perturbation spread) to nine public connectomes and to decoder-only transformers, and runs causal perturbation experiments in Pythia language models. Everything runs on a laptop (tested with 4 CPU cores, 16 GB RAM, no GPU).
 
@@ -9,10 +9,10 @@ The analysis applies the same reentry measures (reciprocity, trophic incoherence
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-bash run_all.sh          # downloads data, reruns all analyses, redraws figures (about 2.5 h)
+bash run_all.sh          # downloads data, reruns all analyses, redraws figures (about 4 h)
 ```
 
-The precomputed outputs used in the manuscript are already in `results/` and `figures/`, so `python scripts/make_fig.py` and `python scripts/make_fig23.py` redraw the figures without rerunning the analyses.
+The precomputed outputs used in the manuscript are already in `results/` and `figures/`, so `python scripts/make_fig1_v2.py` and `python scripts/make_fig23.py` redraw the figures without rerunning the analyses.
 
 ## Contents
 
@@ -24,7 +24,12 @@ The precomputed outputs used in the manuscript are already in `results/` and `fi
 | `scripts/sensitivity.py` | Ten sensitivity variants (edge types, thresholds, node sets) | Table 2 |
 | `scripts/connectome_downward.py` | Linear perturbation spread on each connectome | Figure 2 |
 | `scripts/llm_reentry.py` | Residual-stream perturbations in Pythia under teacher forcing and free generation; PCI-like index | Figure 3 |
-| `scripts/make_fig.py`, `scripts/make_fig23.py` | Figures 1 to 3 and the Table 1 csv | Figures |
+| `scripts/revision_nulls_coarse.py` | Degree+strength-preserving, weight-shuffled and binary nulls; coarse-graining to cell classes, types, neuropils and spatial bins | Table 3, Figure 1b |
+| `scripts/revision_transformer_graphs.py` | Autoregressive-edge weight sensitivity, layer-level graphs, looped-transformer and hierarchical-RNN controls | Results, Figure 1a |
+| `scripts/llm_feedback_control.py` | Positive control: Pythia-160M with soft-token or hidden-state feedback, teacher-forced | Results |
+| `scripts/downward_sensitivity.py` | Gain and horizon sensitivity of the perturbation-spread ratio | Results |
+| `scripts/make_fig1_v2.py`, `scripts/make_fig23.py` | Figure 1 (revised), Figures 2 and 3 | Figures |
+| `scripts/make_fig.py` | Original Figure 1 and the Table 1 csv | |
 | `results/` | All result tables as csv | |
 | `figures/` | Figures as PNG | |
 
@@ -34,7 +39,7 @@ All connectomes are redistributed by the Netzschleuder repository (T. P. Peixoto
 
 ## Notes
 
-- Random seeds are fixed (`numpy` seed 0 for nulls, 1 for perturbation sources; `torch` generator seed 0), so reruns reproduce the published numbers up to floating-point differences.
+- Random seeds are fixed (`numpy` seed 0 for nulls, 1 for perturbation sources, 7 for the revision nulls; `torch` generator seed 0), so reruns reproduce the published numbers up to floating-point differences.
 - FlyWire and MICrONS nulls use 20 rewired networks with 3 swap attempts per edge; smaller graphs use 50 to 100 nulls with 10 attempts per edge.
 
 ## License
