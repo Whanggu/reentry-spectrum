@@ -9,6 +9,7 @@ python scripts/reentry_v2.py $D results/res_big.csv flywire microns            #
 python scripts/transformer_graph.py results/res_transformer.csv                # ~2 min
 python scripts/sensitivity.py $D results/res_sensitivity.csv                   # ~20 min
 python scripts/connectome_downward.py $D results/res_downward_v2.csv 10        # ~15 min
+python scripts/downward_sensitivity.py $D results/res_downward_sens.csv       # g/T sensitivity, ~10 min
 python scripts/llm_reentry.py results/res_llm_reentry.csv \
     EleutherAI/pythia-160m@main EleutherAI/pythia-160m@step0                   # ~25 min (downloads models)
 python scripts/llm_reentry.py results/res_llm_reentry_large.csv --n_prompts 6 --alphas 1.0 \
