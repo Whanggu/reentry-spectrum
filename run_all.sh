@@ -16,3 +16,12 @@ python scripts/llm_reentry.py results/res_llm_reentry_large.csv --n_prompts 6 --
     EleutherAI/pythia-410m@main EleutherAI/pythia-410m@step0 EleutherAI/pythia-1b@main   # ~40 min
 python scripts/make_fig.py                                                     # Figure 1 + Table 1 csv
 python scripts/make_fig23.py                                                   # Figures 2 and 3
+
+# --- Revision analyses (reviewer response) ---
+python scripts/revision_nulls_coarse.py small   results/rev_small.csv      # strength/binary/weight-shuffle nulls + coarse-graining, ~15 min
+python scripts/revision_nulls_coarse.py flywire results/rev_flywire.csv    # ~40 min
+python scripts/revision_nulls_coarse.py microns results/rev_microns.csv    # ~40 min
+python scripts/revision_transformer_graphs.py results/rev_transformer_graphs.csv
+python scripts/llm_feedback_control.py results/rev_llm_feedback.csv         # continuous-feedback positive control, ~10 min
+python -c "import pandas as pd; pd.concat([pd.read_csv(f'results/rev_{p}.csv') for p in ('small','flywire','microns')]).to_csv('results/rev_nulls_coarse_all.csv', index=False)"
+python scripts/make_fig1_v2.py
