@@ -1,5 +1,7 @@
 # A reentry spectrum across nervous systems and language models
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25074961.svg)](https://doi.org/10.5281/zenodo.25074961)
+
 Code and results for the manuscript *A reentry spectrum across nervous systems and language models: benchmarking theory-derived indicators of consciousness* (in preparation for *Neuroscience of Consciousness*) by Jong Seok Bae, Department of Neurology, Kangdong Sacred Heart Hospital, Hallym University College of Medicine, Seoul, Republic of Korea.
 
 The analysis applies the same reentry measures (reciprocity, trophic incoherence, backward share of weight, perturbation spread) to nine public connectomes and to decoder-only transformers, and runs causal perturbation experiments in Pythia language models. Everything runs on a laptop (tested with 4 CPU cores, 16 GB RAM, no GPU).
