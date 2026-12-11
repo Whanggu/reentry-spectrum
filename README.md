@@ -32,6 +32,10 @@ The precomputed outputs used in the manuscript are already in `results/` and `fi
 | `scripts/downward_sensitivity.py` | Gain and horizon sensitivity of the perturbation-spread ratio | Results |
 | `scripts/make_fig1_v2.py`, `scripts/make_fig23.py` | Figure 1 (revised), Figures 2 and 3 | Figures |
 | `scripts/make_fig.py` | Original Figure 1 and the Table 1 csv | |
+| `scripts/revision2_null_diagnostics.py`, `scripts/revision2_dense_convergence.py` | Second revision: swap acceptance, original-edge overlap, strength-preservation error and F0 convergence of the constrained nulls | Table S1, Figure S1 |
+| `scripts/revision2_permutation.py` | Exact one-sided permutation tests over datasets and species | Statistics, Table S4 |
+| `scripts/make_fig1_v3.py`, `scripts/make_fig4.py`, `scripts/make_figS1.py` | Figure 1 (second revision), Figure 4 (positive control), Figure S1 | Figures |
+| `scripts/make_supplement.py` | Supplementary Tables S1–S6 and Figure S1 | `supplementary/` |
 | `results/` | All result tables as csv | |
 | `figures/` | Figures as PNG | |
 
@@ -41,7 +45,7 @@ All connectomes are redistributed by the Netzschleuder repository (T. P. Peixoto
 
 ## Notes
 
-- Random seeds are fixed (`numpy` seed 0 for nulls, 1 for perturbation sources, 7 for the revision nulls; `torch` generator seed 0), so reruns reproduce the published numbers up to floating-point differences.
+- Random seeds are fixed (`numpy` seed 0 for nulls, 1 for perturbation sources, 7 for the revision nulls, 11 for the null diagnostics; `torch` generator seed 0), so reruns reproduce the published numbers up to floating-point differences.
 - FlyWire and MICrONS nulls use 20 rewired networks with 3 swap attempts per edge; smaller graphs use 50 to 100 nulls with 10 attempts per edge.
 
 ## License

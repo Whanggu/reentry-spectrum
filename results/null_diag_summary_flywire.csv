@@ -1,0 +1,3 @@
+system,null,rep,n,m,attempted,accepted,acceptance,overlap_final,instr_med_err,instr_max_err,outstr_med_err,outstr_max_err,exact_classes,n_weight_values
+Drosophila adult (FlyWire),degree,0,134181,2700513,8101539,8019696,0.9898978453353122,0.005398603894889601,0.3383458646616541,139.125,0.0,0.0,True,600
+Drosophila adult (FlyWire),strength,0,134181,2700513,8101539,8010316,0.9887400406268488,0.005604120402308747,0.0,6.045454545454546,0.0,0.0,False,600

@@ -25,3 +25,13 @@ python scripts/revision_transformer_graphs.py results/rev_transformer_graphs.csv
 python scripts/llm_feedback_control.py results/rev_llm_feedback.csv         # continuous-feedback positive control, ~10 min
 python -c "import pandas as pd; pd.concat([pd.read_csv(f'results/rev_{p}.csv') for p in ('small','flywire','microns')]).to_csv('results/rev_nulls_coarse_all.csv', index=False)"
 python scripts/make_fig1_v2.py
+
+# --- Second revision (null diagnostics, statistics, Figure 4, supplementary material) ---
+python scripts/revision2_null_diagnostics.py small     # swap acceptance, edge overlap, strength error, F0 convergence (~2 min)
+python scripts/revision2_null_diagnostics.py coarse    # coarse-grained graphs (~5 min)
+python scripts/revision2_null_diagnostics.py flywire   # ~2 min
+python scripts/revision2_null_diagnostics.py microns   # ~3 min
+python scripts/revision2_dense_convergence.py          # dense areal-scale graphs, up to 200 swaps per edge (~15 min)
+python scripts/revision2_permutation.py                # exact one-sided permutation tests
+python scripts/make_fig1_v3.py; python scripts/make_fig4.py; python scripts/make_figS1.py
+python scripts/make_supplement.py                      # supplementary/supplementary_material.md (pandoc -> docx/pdf)
